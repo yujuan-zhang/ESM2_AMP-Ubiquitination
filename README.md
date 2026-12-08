@@ -1,5 +1,7 @@
 # ESM2-Ubiquitination Prediction
 
+> **Publication:** *PLOS Computational Biology* (2025). [Read the paper](https://doi.org/10.1371/journal.pcbi.1013268).
+
 ## What it does
 
 Predict which lysine (K) residues in a protein are likely to be ubiquitinated.
